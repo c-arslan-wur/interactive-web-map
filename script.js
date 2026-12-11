@@ -2003,7 +2003,7 @@ async function initMap(inputJSON) {
 			<div style="font-size:1.1em;font-weight:600;text-decoration:underline;margin-bottom:4px;">Protected Area</div>
 			${propertyCheck("Site", props?.name)}
 			${propertyCheck("Designation", props?.desig_eng)}
-			${propertyCheck("Reported Area", props?.rep_area, ' km&sup2')}
+			${propertyCheck("Reported Area", props?.rep_area*100, ' ha')}
 			${supplementaryInfo ? `<div>${supplementaryInfo}</div>` : ''}
 		`;
 	}
